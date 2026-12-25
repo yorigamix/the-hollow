@@ -5,7 +5,7 @@
 <p><em>Five nights inside Mizuki's Japanese house. She remembers where you hid.</em></p>
 
 <p>
-  <img src="https://img.shields.io/badge/Version-V0.9.5-9e3226?labelColor=12100e" alt="Version V0.9.5">
+  <img src="https://img.shields.io/badge/Version-V0.9.5--2-9e3226?labelColor=12100e" alt="Version V0.9.5-2">
   <img src="https://img.shields.io/badge/Windows-9e3226?labelColor=12100e" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-9e3226?labelColor=12100e" alt="Linux">
   <img src="https://img.shields.io/badge/Android-9%2B-9e3226?labelColor=12100e" alt="Android 9+">
@@ -28,10 +28,10 @@ Three weeks ago, a quiet girl named Mizuki started talking to you and asked you 
 
 | Platform | File | Size | Needs |
 | --- | --- | --- | --- |
-| Windows | [TheHollow-V0.9.5-Windows.exe](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5/TheHollow-V0.9.5-Windows.exe) | 511 MB | Windows 10/11 64-bit, 4 GB RAM |
-| Linux (Debian / Ubuntu) | [TheHollow-V0.9.5-Debian.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5/TheHollow-V0.9.5-Debian.deb) | 482 MB | Debian 12 / Ubuntu 24.04 |
-| Chromebook | [TheHollow-V0.9.5-Chromebook.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5/TheHollow-V0.9.5-Chromebook.deb) | 378 MB | Chromebook with Linux, 4 GB RAM |
-| Android | [TheHollow-V0.9.5-3-Android.apk](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5/TheHollow-V0.9.5-3-Android.apk) | 521 MB | Android 9 or newer, ARM64 or x86-64 |
+| Windows | [TheHollow-V0.9.5-2-Windows.exe](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5-2/TheHollow-V0.9.5-2-Windows.exe) | 511 MB | Windows 10/11 64-bit, 4 GB RAM |
+| Linux (Debian / Ubuntu) | [TheHollow-V0.9.5-2-Debian.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5-2/TheHollow-V0.9.5-2-Debian.deb) | 482 MB | Debian 12 / Ubuntu 24.04 |
+| Chromebook | [TheHollow-V0.9.5-2-Chromebook.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5-2/TheHollow-V0.9.5-2-Chromebook.deb) | 378 MB | Chromebook with Linux, 4 GB RAM |
+| Android | [TheHollow-V0.9.5-3-Android.apk](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5-2/TheHollow-V0.9.5-3-Android.apk) | 521 MB | Android 9 or newer, ARM64 or x86-64 |
 
 The first launch writes a picture cache of about 300 MB in your player data folder. Leave that space free as well.
 
@@ -40,7 +40,7 @@ The first launch writes a picture cache of about 300 MB in your player data fold
 <details>
 <summary>Windows</summary>
 
-Run `TheHollow-V0.9.5-Windows.exe`. Because the executable is unsigned, Windows SmartScreen may show a warning; select **More info**, then **Run anyway**. The game unpacks its data on startup, so allow a moment for the first load.
+Run `TheHollow-V0.9.5-2-Windows.exe`. Because the executable is unsigned, Windows SmartScreen may show a warning; select **More info**, then **Run anyway**. The game unpacks its data on startup, so allow a moment for the first load.
 
 </details>
 
@@ -51,10 +51,10 @@ Copy the `.deb` file into your Linux environment and install it from a terminal 
 
 ```sh
 sudo apt update
-sudo apt install ./TheHollow-V0.9.5-Debian.deb
+sudo apt install ./TheHollow-V0.9.5-2-Debian.deb
 ```
 
-On a Chromebook, use `./TheHollow-V0.9.5-Chromebook.deb` instead. Once installed, launch `the-hollow` or open it from your application menu. Requires Python 3.11+, OpenGL, and GLU.
+On a Chromebook, use `./TheHollow-V0.9.5-2-Chromebook.deb` instead. Once installed, launch `the-hollow` or open it from your application menu. Requires Python 3.11+, OpenGL, and GLU.
 
 </details>
 
@@ -87,12 +87,12 @@ Play solo offline or with 1 to 4 players in the same house. Windows, Linux, Chro
 
 ## Check your download
 
-Download [SHA256SUMS.txt](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5/SHA256SUMS.txt) into the same folder as your package and verify the hash before installing.
+Download [SHA256SUMS.txt](https://github.com/yorigamix/the-hollow/releases/download/v0.9.5-2/SHA256SUMS.txt) into the same folder as your package and verify the hash before installing.
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\TheHollow-V0.9.5-Windows.exe -Algorithm SHA256
+Get-FileHash .\TheHollow-V0.9.5-2-Windows.exe -Algorithm SHA256
 ```
 
 Compare the printed hash with the matching line in `SHA256SUMS.txt`.
