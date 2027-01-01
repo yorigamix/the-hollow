@@ -5,10 +5,10 @@
 <p><em>Five nights inside Mizuki's Japanese house. She remembers where you hid.</em></p>
 
 <p>
-  <img src="https://img.shields.io/badge/Version-V0.9.7.1-9e3226?labelColor=12100e" alt="Version V0.9.7.1">
+  <img src="https://img.shields.io/badge/Version-V0.9.7.2-9e3226?labelColor=12100e" alt="Version V0.9.7.2">
   <img src="https://img.shields.io/badge/Windows-9e3226?labelColor=12100e" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-9e3226?labelColor=12100e" alt="Linux">
-  <img src="https://img.shields.io/badge/Android-9%2B-9e3226?labelColor=12100e" alt="Android 9+">
+  <img src="https://img.shields.io/badge/Android-11%2B-9e3226?labelColor=12100e" alt="Android 11+">
   <img src="https://img.shields.io/badge/1--4-players-9e3226?labelColor=12100e" alt="1-4 players">
 </p>
 
@@ -28,10 +28,10 @@ Three weeks ago, a quiet girl named Mizuki started talking to you and asked you 
 
 | Platform | File | Size | Needs |
 | --- | --- | --- | --- |
-| Windows | [TheHollow-V0.9.7.1-Windows.exe](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.1/TheHollow-V0.9.7.1-Windows.exe) | 719 MB | Windows 10/11 64-bit, 4 GB RAM |
-| Linux (Debian / Ubuntu) | [TheHollow-V0.9.7.1-Debian.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.1/TheHollow-V0.9.7.1-Debian.deb) | 652 MB | Debian 12 / Ubuntu 24.04 |
-| Chromebook | [TheHollow-V0.9.7.1-Chromebook.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.1/TheHollow-V0.9.7.1-Chromebook.deb) | 542 MB | Chromebook with Linux, 4 GB RAM |
-| Android | [TheHollow-V0.9.7.1-Android.apk](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.1/TheHollow-V0.9.7.1-Android.apk) | 598 MB | Android 9 or newer, ARM64 or x86-64 |
+| Windows | [TheHollow-V0.9.7.2-Windows.exe](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.2/TheHollow-V0.9.7.2-Windows.exe) | 719 MB | Windows 11 64-bit, 4 GB RAM |
+| Linux (Debian / Ubuntu) | [TheHollow-V0.9.7.2-Debian.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.2/TheHollow-V0.9.7.2-Debian.deb) | 652 MB | Debian 12 / Ubuntu 24.04 |
+| Chromebook | [TheHollow-V0.9.7.2-Chromebook.deb](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.2/TheHollow-V0.9.7.2-Chromebook.deb) | 542 MB | Chromebook with Linux, 4 GB RAM |
+| Android | [TheHollow-V0.9.7.2-Android.apk](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.2/TheHollow-V0.9.7.2-Android.apk) | 598 MB | Android 11 or newer, ARM64 or x86-64 |
 
 On Windows and Linux, the first launch writes a picture cache of about 300 MB in your player data folder. Allow that much extra space.
 
@@ -40,7 +40,7 @@ On Windows and Linux, the first launch writes a picture cache of about 300 MB in
 <details>
 <summary>Windows</summary>
 
-Run `TheHollow-V0.9.7.1-Windows.exe`. Because the executable is unsigned, Windows SmartScreen may show a warning; select **More info**, then **Run anyway**. The game unpacks its data on startup, so allow a moment for the first load.
+Run `TheHollow-V0.9.7.2-Windows.exe`. Because the executable is unsigned, Windows SmartScreen may show a warning; select **More info**, then **Run anyway**. The game unpacks its data on startup, so allow a moment for the first load.
 
 </details>
 
@@ -51,17 +51,17 @@ Copy the `.deb` file into your Linux environment and install it from a terminal 
 
 ```sh
 sudo apt update
-sudo apt install ./TheHollow-V0.9.7.1-Debian.deb
+sudo apt install ./TheHollow-V0.9.7.2-Debian.deb
 ```
 
-On a Chromebook, use `./TheHollow-V0.9.7.1-Chromebook.deb` instead. Once installed, launch `the-hollow` or open it from your application menu. Requires Python 3.11+, OpenGL, and GLU.
+On a Chromebook, use `./TheHollow-V0.9.7.2-Chromebook.deb` instead. Once installed, launch `the-hollow` or open it from your application menu. Requires Python 3.11+, OpenGL, and GLU.
 
 </details>
 
 <details>
 <summary>Android</summary>
 
-Open `TheHollow-V0.9.7.1-Android.apk` (build 40) on your device. If prompted, allow installs from that app once. If an older version is already installed, choose **Update** to keep your progress (uninstalling erases app data).
+Open `TheHollow-V0.9.7.2-Android.apk` (build 41) on your device. If prompted, allow installs from that app once. If an older version is already installed, choose **Update** to keep your progress (uninstalling erases app data).
 
 </details>
 
@@ -84,16 +84,16 @@ Open `TheHollow-V0.9.7.1-Android.apk` (build 40) on your device. If prompted, al
 
 ## Play together
 
-Play solo offline or with 1 to 4 players in the same house. Windows, Linux, Chromebook, and Android all share lobbies on the same local network or over the internet using **UDP 7777**. Protocol 10 allows V0.9.7.1, V0.9.7, V0.9.5, V0.9.3, and V0.9.1 to play together.
+Play solo offline or with 1 to 4 players in the same house. Windows, Linux, Chromebook, and Android all share lobbies on the same local network or over the internet using **UDP 7777**. Protocol 10 allows V0.9.7.2, V0.9.7.1, V0.9.7, V0.9.5, V0.9.3, and V0.9.1 to play together.
 
 ## Check your download
 
-Download [SHA256SUMS.txt](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.1/SHA256SUMS.txt) into the same folder as your package and verify the hash before installing.
+Download [SHA256SUMS.txt](https://github.com/yorigamix/the-hollow/releases/download/v0.9.7.2/SHA256SUMS.txt) into the same folder as your package and verify the hash before installing.
 
 PowerShell (Windows):
 
 ```powershell
-Get-FileHash .\TheHollow-V0.9.7.1-Windows.exe -Algorithm SHA256
+Get-FileHash .\TheHollow-V0.9.7.2-Windows.exe -Algorithm SHA256
 ```
 
 Compare the printed hash with the matching line in `SHA256SUMS.txt`.
